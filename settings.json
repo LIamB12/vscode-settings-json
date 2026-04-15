@@ -1,0 +1,52 @@
+{
+  "workbench.editor.enablePreview": false,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.colorTheme": "Catppuccin Macchiato",
+  "workbench.iconTheme": "catppuccin-macchiato",
+
+  "catppuccin.bracketMode": "neovim",
+  "catppuccin.accentColor": "mauve",
+  "catppuccin.italicKeywords": false,
+
+  "diffEditor.renderSideBySideInlineBreakpoint": 0,
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  "editor.fontFamily": "'Monaspace Xenon NF', monospace",
+  "editor.stickyScroll.enabled": false,
+  "editor.fontLigatures": "'calt', 'liga'",
+  "editor.semanticHighlighting.enabled": true,
+  "editor.minimap.autohide": "mouseover",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.guides.indentation": false,
+  "editor.formatOnSave": true,
+
+  "terminal.integrated.minimumContrastRatio": 1,
+  "terminal.integrated.initialHint": false,
+
+  "breadcrumbs.enabled": false,
+
+  "vim.highlightedyank.enable": true,
+  "vim.useSystemClipboard": true,
+
+  "zenMode.centerLayout": false,
+  "zenMode.hideActivityBar": true,
+  "zenMode.showTabs": "single",
+  "zenMode.hideLineNumbers": false,
+  "zenMode.hideStatusBar": true,
+  "zenMode.restore": true,
+
+  // "python.defaultInterpreterPath": "C:\\Users\\Liam\\AppData\\Local\\Microsoft\\WindowsApps\\python3.12.exe",
+
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+  },
+
+  "gopls": {
+    "ui.semanticTokens": true,
+  },
+
+  "gitlens.currentLine.enabled": false,
+  "gitlens.codeLens.enabled": false,
+  "window.customTitleBarVisibility": "windowed",
+}
